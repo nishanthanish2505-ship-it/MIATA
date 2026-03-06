@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MIATA - Medical Imaging Accredited Training Academy</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+line-height:1.6;
+color:#333;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+header{
+background:#0a3d62;
+color:white;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#1e90ff;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+background:white;
+color:#1e90ff;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+}
+
+section{
+padding:60px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#f4f4f4;
+padding:25px;
+border-radius:8px;
+}
+
+.locations{
+background:#f9f9f9;
+}
+
+.location-item{
+padding:10px 0;
+border-bottom:1px solid #ddd;
+}
+
+footer{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:25px 0;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#1e90ff;
+color:white;
+padding:12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.success{
+color:green;
+text-align:center;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<h2>MIATA</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#curriculum">Curriculum</a></li>
+<li><a href="#locations">Locations</a></li>
+<li><a href="#admissions">Admissions</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<h1>Medical Imaging Accredited Training Academy</h1>
+<p>Advanced Clinical Ultrasound & Imaging Education</p>
+<a href="#contact" class="btn">Apply Now</a>
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">Why Choose MIATA</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Global Training</h3>
+<p>Training programs designed with international clinical standards.</p>
+</div>
+
+<div class="card">
+<h3>Expert Faculty</h3>
+<p>Courses taught by experienced radiologists and imaging specialists.</p>
+</div>
+
+<div class="card">
+<h3>Clinical Exposure</h3>
+<p>Hands-on training through partner hospitals and imaging centres.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="curriculum">
+<div class="container">
+
+<h2 class="section-title">Program Curriculum</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Ultrasound Physics</h3>
+<p>Fundamentals of diagnostic ultrasound and imaging principles.</p>
+</div>
+
+<div class="card">
+<h3>Abdominal Imaging</h3>
+<p>Advanced techniques for abdominal ultrasound interpretation.</p>
+</div>
+
+<div class="card">
+<h3>Obstetric Imaging</h3>
+<p>Clinical ultrasound in pregnancy and fetal evaluation.</p>
+</div>
+
+<div class="card">
+<h3>Vascular Ultrasound</h3>
+<p>Techniques for Doppler and vascular diagnostics.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="locations" class="locations">
+<div class="container">
+
+<h2 class="section-title">Training Locations</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>India</h3>
+<div class="location-item">Chennai</div>
+<div class="location-item">Bangalore</div>
+<div class="location-item">Hyderabad</div>
+</div>
+
+<div class="card">
+<h3>Malaysia</h3>
+<div class="location-item">Kuala Lumpur</div>
+</div>
+
+<div class="card">
+<h3>Mauritius</h3>
+<div class="location-item">Partner Diagnostic Centres</div>
+</div>
+
+<div class="card">
+<h3>Middle East</h3>
+<div class="location-item">Partner Hospitals</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="admissions">
+<div class="container">
+
+<h2 class="section-title">Admissions Requirements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Eligibility</h3>
+<p>MBBS, BDS, BAMS, BHMS, Nursing or allied healthcare professionals.</p>
+</div>
+
+<div class="card">
+<h3>Documents</h3>
+<p>Academic certificates, CV and identification documents.</p>
+</div>
+
+<div class="card">
+<h3>Interview</h3>
+<p>Short online interview with our academic team.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="fees">
+<div class="container">
+
+<h2 class="section-title">Program Fees</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Tuition Fee</h3>
+<p>Includes academic modules and training materials.</p>
+</div>
+
+<div class="card">
+<h3>Clinical Training</h3>
+<p>Hands-on training in partner hospitals.</p>
+</div>
+
+<div class="card">
+<h3>Internship</h3>
+<p>Optional internship opportunities after completion.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2 class="section-title">Apply Now</h2>
+
+<form id="applyForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Submit Application</button>
+
+<div id="successMessage" class="success"></div>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+
+<p>© 2026 MIATA - Medical Imaging Accredited Training Academy</p>
+
+</footer>
+
+<script>
+
+document.getElementById("applyForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+document.getElementById("successMessage").innerText =
+"Application submitted successfully! Our team will contact you soon.";
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
